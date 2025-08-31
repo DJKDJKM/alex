@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex the Cat Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Alex the Cat Simulator</h1>
+        
+        <div class="cat-container">
+            <div class="cat" id="alex">
+                <div class="cat-face">
+                    <div class="eyes">
+                        <div class="eye left-eye"></div>
+                        <div class="eye right-eye"></div>
+                    </div>
+                    <div class="nose"></div>
+                    <div class="mouth"></div>
+                </div>
+                <div class="cat-body">
+                    <div class="paws">
+                        <div class="paw"></div>
+                        <div class="paw"></div>
+                        <div class="paw"></div>
+                        <div class="paw"></div>
+                    </div>
+                </div>
+                <div class="tail"></div>
+            </div>
+            
+            <div class="status-message" id="statusMessage">Alex is looking at you curiously...</div>
+        </div>
+        
+        <div class="stats-container">
+            <div class="stat">
+                <label>Hunger:</label>
+                <div class="stat-bar">
+                    <div class="stat-fill" id="hungerBar"></div>
+                </div>
+                <span id="hungerValue">50</span>%
+            </div>
+            
+            <div class="stat">
+                <label>Happiness:</label>
+                <div class="stat-bar">
+                    <div class="stat-fill" id="happinessBar"></div>
+                </div>
+                <span id="happinessValue">50</span>%
+            </div>
+            
+            <div class="stat">
+                <label>Energy:</label>
+                <div class="stat-bar">
+                    <div class="stat-fill" id="energyBar"></div>
+                </div>
+                <span id="energyValue">50</span>%
+            </div>
+        </div>
+        
+        <div class="game-info">
+            <div class="info-stat">
+                <strong>Days Survived:</strong> <span id="dayCounter">0</span>
+            </div>
+            <div class="info-stat">
+                <strong>Difficulty:</strong> <span id="difficultyLevel">1.0x</span>
+            </div>
+            <div class="info-stat">
+                <strong>Mood:</strong> <span id="moodDisplay">Neutral</span>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="feedBtn" class="control-btn feed">🍽️ Feed Alex</button>
+            <button id="playBtn" class="control-btn play">🎾 Play with Alex</button>
+            <button id="sleepBtn" class="control-btn sleep">😴 Let Alex Sleep</button>
+            <button id="petBtn" class="control-btn pet">👋 Pet Alex</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
